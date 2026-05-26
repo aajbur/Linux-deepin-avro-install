@@ -1,0 +1,7 @@
+
+sudo apt update && sudo apt install -y ibus ibus-avro gjs && ibus restart
+
+
+
+ibus-daemon -drx && ibus-setup
+
